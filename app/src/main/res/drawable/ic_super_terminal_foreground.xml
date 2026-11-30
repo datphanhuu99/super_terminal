@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Super Terminal launcher foreground: a ">_" prompt inside a display, with cast waves.
+     Adaptive icon canvas is 108x108; everything stays inside the 66x66 safe zone (21..87). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Display frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:pathData="M30,32 L78,32 Q82,32 82,36 L82,66 Q82,70 78,70 L30,70 Q26,70 26,66 L26,36 Q26,32 30,32 Z" />
+
+    <!-- Stand -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,78 L64,78 M54,70 L54,78" />
+
+    <!-- Prompt chevron ">" -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF4ADE80"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,42 L44,50 L35,58" />
+
+    <!-- Cursor "_" -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF4ADE80"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M49,58 L59,58" />
+
+    <!-- Cast waves (bottom-right corner of the display) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M66,62 Q71,62 71,67 M66,56 Q77,56 77,67" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M66,64.5 A2.5,2.5 0 1,1 66,69.5 A2.5,2.5 0 1,1 66,64.5 Z" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_external_display">Xuất màn hình</string>
+    <string name="action_stop_external_display">Dừng xuất màn hình</string>
+    <string name="msg_no_external_display">Không tìm thấy màn hình ngoài. Hãy cắm màn hình qua USB-C/HDMI hoặc bật Tùy chọn nhà phát triển > Mô phỏng màn hình phụ.</string>
+    <string name="msg_external_display_casting">Đang xuất ra %1$s</string>
+</resources>
